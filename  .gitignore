@@ -1,0 +1,15 @@
+# Frontend / React
+Frontend/node_modules/
+Frontend/build/
+Frontend/.idea/
+Frontend/*.log
+
+# Backend / Spring Boot
+Backend/target/
+Backend/.idea/
+Backend/*.iml
+Backend/*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
